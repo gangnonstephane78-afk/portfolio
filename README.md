@@ -1,68 +1,94 @@
 
-# Stéfane GANGNON
-### Economics | Data Science | Econometrics | Financial Innovation
+<div align="center">
 
-<p align="center">
-  <strong>Exploring the intersection of Economics, Data and Technology.</strong>
-</p>
+# STÉFANE GANGNON
+
+### Economics | Quantitative Studies | Data Science | Financial Innovation
+
+**Exploring the intersection of Economics, Mathematics, Data and Technology.**
+
+![Profile Banner](assets/profile-banner.png)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/gangnonstephane78-afk)
+[![FORMALINK](https://img.shields.io/badge/FORMALINK-Live%20Prototype-00A884?style=for-the-badge)](https://formlink-48q9pujjzzlymkzdi9xhzu.streamlit.app/)
+
+</div>
 
 ---
 
 ## About Me
 
-I am an aspiring economist from Benin, interested in understanding economic challenges through quantitative analysis, empirical research and digital innovation.
+I am a young individual from Benin with a strong interest in quantitative fields, particularly economics, applied mathematics, econometrics, finance, and data science.
 
-My academic interests include economics, econometrics, financial systems and data science.
+I am interested in how quantitative analysis, empirical data, and digital tools can contribute to a better understanding of economic challenges and the exploration of innovative solutions, particularly in emerging economies.
 
-I believe that technology and economic knowledge can contribute to more inclusive economic opportunities, particularly in emerging economies.
-
-## My Portfolio
-
-This repository presents my academic journey, independent initiatives, research interests and ongoing development.
-
-### Main Areas
-
-- Academic Background
-- Independent Projects
-- Exploratory Research
-- Leadership & Community Engagement
-- Skills & Technical Learning
-- Future Academic Goals
+I aim to develop strong foundations at the intersection of these disciplines and eventually contribute to research and initiatives promoting economic development and financial inclusion.
 
 ---
 
-## Featured Project: FORMALINK
+## Featured Project — FORMALINK
 
-**From Informal Activity to Economic Opportunity**
+<div align="center">
+
+# FORMALINK
+### From Informal Activity to Economic Opportunity
+
+**Technology × Data × Economics**
+
+![FORMALINK Main Interface](assets/formalink-home.png)
+
+[![Open Platform](https://img.shields.io/badge/OPEN-FORMALINK-00A884?style=for-the-badge)](https://formlink-48q9pujjzzlymkzdi9xhzu.streamlit.app/)
+
+</div>
+
+### Project Overview
 
 FORMALINK is an early-stage digital platform prototype exploring how structured financial records and data analytics can help informal micro-entrepreneurs better understand and organize their economic activities.
 
 ### The Challenge
 
-Many informal businesses face difficulties recording revenues, expenses and profits. This lack of structured information can create barriers to financial visibility and economic opportunities.
+Many informal businesses face difficulties recording revenues, expenses and profits. The lack of structured financial information can limit their ability to understand their performance and explore economic opportunities.
 
-### My Research Question
+### Research Question
 
 How can digital record-keeping tools and data analytics help informal micro-entrepreneurs structure their activities, understand their profitability and prepare progressively for formalization?
 
-### Project Objectives
+### Key Features
 
-- Improve basic financial record-keeping.
-- Organize daily business transactions.
-- Visualize revenues, expenses and profits.
-- Explore financial information and inclusion.
-- Investigate progressive formalization pathways.
+- Business profile management.
+- Recording business operations.
+- Revenue and expense tracking.
+- Profitability monitoring.
+- Data visualization.
+- Exploratory economic research.
 
-### Technologies
+### Platform Preview
 
-`Python` `Streamlit` `Pandas` `Plotly` `Git` `GitHub`
+<div align="center">
 
-### Explore the Project
+| Business Profile | Financial Operations |
+|:---:|:---:|
+| ![Profile](assets/formalink-profile.png) | ![Operations](assets/formalink-operations.png) |
+
+| Data Dashboard | Research Section |
+|:---:|:---:|
+| ![Dashboard](assets/formalink-dashboard.png) | ![Research](assets/formalink-research.png) |
+
+</div>
+
+### Technologies Used
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Project status:** Early-stage prototype under development.
 
 - [Launch FORMALINK](https://formlink-48q9pujjzzlymkzdi9xhzu.streamlit.app/)
-- [GitHub Repository](https://github.com/gangnonstephane78-afk/FORMALINK)
-
-**Status:** Early-stage prototype under development.
+- [Explore the source code](https://github.com/gangnonstephane78-afk/FORMALINK)
 
 ---
 
@@ -70,9 +96,11 @@ How can digital record-keeping tools and data analytics help informal micro-entr
 
 ### Exploratory Field Survey — Benin
 
-An exploratory field survey involving 20 micro-entrepreneurs was conducted as part of the FORMALINK initiative.
+As part of the FORMALINK initiative, an exploratory field survey involving 20 micro-entrepreneurs was conducted to explore business organization and financial record-keeping practices.
 
-The research explores:
+![Research Data Visualization](assets/research-chart.png)
+
+### Research Areas
 
 - Business organization.
 - Revenue and expense management.
@@ -81,7 +109,7 @@ The research explores:
 - Digital technology usage.
 - Challenges affecting informal businesses.
 
-**Methodological note:** This exploratory sample of 20 respondents is not statistically representative of all informal entrepreneurs in Benin.
+**Methodological limitation:** The exploratory sample of 20 respondents is not statistically representative of all informal entrepreneurs in Benin.
 
 ---
 
@@ -93,11 +121,10 @@ These foundations have shaped my interest in quantitative economics, financial a
 
 ---
 
-## Leadership & Activities
+## Leadership & Community Engagement
 
-My community involvement and extracurricular experiences include:
+My extracurricular and community experiences include:
 
-- Community volunteering.
 - Red Cross-related volunteer activities.
 - Road safety awareness initiatives.
 - Environmental clean-up activities.
@@ -107,45 +134,53 @@ My community involvement and extracurricular experiences include:
 
 ## Skills & Interests
 
-**Academic interests**
-- Economics
-- Accounting
-- Financial analysis
-- Econometrics
-- Applied mathematics
+### Academic Interests
 
-**Technical learning**
+- Economics
+- Applied Mathematics
+- Econometrics
+- Finance
+- Data Science
+- Quantitative Analysis
+
+### Technical Learning
+
 - Python
-- Data analysis
-- Data visualization
+- Data Analysis
+- Data Visualization
 - Streamlit
 - Git and GitHub
 
-**Personal development**
+### Personal Development
+
 - Research
-- Critical thinking
-- Problem-solving
+- Critical Thinking
+- Problem-Solving
 - Teamwork
-- Community engagement
+- Community Engagement
 
 ---
 
 ## Future Goals
 
-My ambition is to pursue undergraduate studies in Economics or a related quantitative field, strengthening my foundations in mathematics, econometrics, finance and data science.
+My ambition is to pursue undergraduate studies in a quantitative field or a related discipline while strengthening my foundations in mathematics, econometrics, finance, and data science.
 
-In the long term, I hope to contribute to research and technological initiatives addressing financial inclusion and economic development in Africa.
+In the long term, I hope to develop expertise at the intersection of these disciplines and contribute to research and initiatives that promote financial inclusion and economic development in Africa.
 
 ---
 
 ## Connect
 
-**GitHub:** [My GitHub Profile](https://github.com/gangnonstephane78-afk)
+<div align="center">
 
-**Location:** Benin, West Africa
+**Stéfane GANGNON**
+
+Benin | West Africa
+
+[![GitHub](https://img.shields.io/badge/GitHub-Visit%20my%20profile-181717?style=for-the-badge&logo=github)](https://github.com/gangnonstephane78-afk)
 
 ---
 
-<p align="center">
-  <em>Learning through research. Building through innovation. Exploring economics through data.</em>
-</p>
+*Learning through research. Building through innovation. Exploring economics through data.*
+
+</div>
