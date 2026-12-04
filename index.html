@@ -1,1 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Stéfane GANGNON — Portfolio in Economics, Data Science, Econometrics & Financial Innovation.">
+<title>Stéfane GANGNON | Economics, Data & Technology</title>
+<link href="https://googleapis.com" rel="stylesheet">
 
+<style>
+:root {
+  --bg: #070e1a;
+  --panel: #0f1b2d;
+  --panel-hover: #14243b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --blue: #38bdf8;
+  --green: #34d399;
+  --purple: #a78bfa;
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+* { box-sizing: border-box; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a { color: var(--blue); text-decoration: none; transition: 0.2s; }
+a:hover { opacity: 0.85; }
+
+.container { width: min(1060px, 90%); margin: auto; }
+
+/* Navigation */
+nav {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 0; border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; background: rgba(7, 14, 26, 0.92);
+  backdrop-filter: blur(10px); z-index: 100;
+}
+.logo { font-weight: 800; font-size: 20px; color: white; letter-spacing: -0.5px; }
+.logo span { color: var(--blue); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 18px; }
+.nav-links a { color: var(--muted); font-size: 13.5px; font-weight: 600; }
+.nav-links a:hover { color: white; }
+
+/* Hero Section */
+.hero { padding: 95px 0 75px; }
+.tag {
+  color: var(--green); letter-spacing: 1.5px; font-size: 12px; font-weight: 700;
+  text-transform: uppercase; display: inline-block; margin-bottom: 12px;
+}
+h1 {
+  font-size: clamp(38px, 6.5vw, 66px); line-height: 1.08;
+  margin: 8px 0 22px; font-weight: 800; letter-spacing: -1.5px;
+}
+h1 span { color: var(--blue); }
+.hero-sub { font-size: 20px; font-weight: 600; color: white; margin-bottom: 12px; }
+.hero p { max-width: 680px; color: var(--muted); font-size: 17.5px; margin-top: 0; }
+
+/* Buttons */
+.buttons { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+.btn {
+  padding: 12px 22px; border-radius: 8px; display: inline-flex; align-items: center; gap: 8px;
+  font-weight: 600; font-size: 14.5px; transition: transform 0.2s, background 0.2s;
+}
+.btn:hover { transform: translateY(-2px); text-decoration: none; }
+.primary { background: var(--blue); color: #070e1a; }
+.secondary { background: var(--panel); color: var(--text); border: 1px solid var(--border); }
+.secondary:hover { background: var(--panel-hover); }
+
+/* Sections & Cards */
+section { padding: 75px 0; border-top: 1px solid var(--border); }
+h2 { font-size: 30px; margin: 0 0 10px; font-weight: 800; letter-spacing: -0.5px; }
+.subtitle { color: var(--muted); margin-bottom: 35px; font-size: 16px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+
+.card {
+  background: var(--panel); padding: 28px; border-radius: 14px;
+  border: 1px solid var(--border); transition: background 0.2s;
+}
+.card:hover { background: var(--panel-hover); }
+.card h3 { margin-top: 0; font-size: 19px; color: white; margin-bottom: 10px; }
+.card p { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
+.card p:last-child { margin-bottom: 0; }
+
+/* Featured Project */
+.project-card {
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: linear-gradient(145deg, #0f1b2d 0%, #0a1322 100%);
+}
+.project-badge {
+  display: inline-block; background: rgba(52, 211, 153, 0.12); color: var(--green);
+  padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; margin-bottom: 14px;
+}
+.tech-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.tech-tag {
+  background: rgba(56, 189, 248, 0.1); color: var(--blue);
+  padding: 5px 12px; border-radius: 6px; font-size: 13px; font-weight: 600;
+}
+
+ul.styled-list { padding-left: 20px; color: var(--muted); margin: 12px 0; }
+ul.styled-list li { margin-bottom: 10px; font-size: 15px; }
+ul.styled-list strong { color: var(--text); }
+
+/* Visual Data Bars (Research Section) */
+.chart-box { margin-top: 15px; }
+.bar-row { margin-bottom: 18px; }
+.bar-label { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+.bar-track { width: 100%; height: 12px; background: rgba(255,255,255,0.06); border-radius: 999px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; }
+.fill-green { background: var(--green); }
+.fill-blue { background: var(--blue); }
+.fill-purple { background: var(--purple); }
+.fill-amber { background: #fbbf24; }
+
+/* Education Timeline */
+.timeline-item { border-left: 2px solid var(--blue); padding-left: 20px; margin-bottom: 28px; }
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-date { color: var(--green); font-size: 13px; font-weight: 700; }
+.timeline-title { font-size: 18px; font-weight: 700; color: white; margin: 4px 0; }
+.timeline-sub { color: var(--blue); font-size: 14.5px; font-weight: 500; margin-bottom: 8px; }
+
+/* Vision Roadmap */
+.roadmap-step { border-top: 3px solid var(--blue); }
+.roadmap-step.step-2 { border-top-color: var(--purple); }
+.roadmap-step.step-3 { border-top-color: var(--green); }
+.step-num { font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+
+/* Contact & Footer */
+.contact-box { text-align: center; max-width: 650px; margin: auto; }
+footer { padding: 40px 0; text-align: center; color: var(--muted); border-top: 1px solid var(--border); font-size: 14px; }
+
+@media(max-width: 720px) {
+  nav { flex-direction: column; gap: 14px; padding: 15px 0; }
+  .nav-links { justify-content: center; gap: 12px; }
+  .hero { padding: 60px 0 50px; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<nav>
+  <div class="logo">SG<span>.</span>PORTFOLIO</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#education">Education</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#skills">Skills</a>
+    <a href="#vision">Vision</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">01 / Home · Economics · Data Science · Financial Innovation</div>
+  <h1>Stéfane <span>GANGNON</span></h1>
+  <div class="hero-sub">Economics · Data Science · Financial Innovation</div>
+  <p>
+    Exploring how empirical data, econometrics, and digital tools can bridge the gap between informal micro-enterprises and sustainable economic opportunities.
+  </p>
+  <div class="buttons">
+    <a class="btn primary" href="#projects">Explore FORMALINK</a>
+    <a class="btn secondary" href="#research">View Field Research (N=20)</a>
+    <a class="btn secondary" href="https://github.com" target="_blank" rel="noopener">GitHub Profile</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="tag">02 / About Me</div>
+  <h2>From Macroeconomic Data to Field Action</h2>
+  <p class="subtitle">Understanding why informal businesses stay excluded—and building tools to change it.</p>
+  <div class="card">
+    <p>
+      My interest in economics began in the classroom, where studying macroeconomic indicators and World Bank reports revealed a striking reality: across Africa, and particularly in Benin, the vast majority of economic activity operates within the informal sector.
+    </p>
+    <p>
+      Driven to understand <em>why</em> so many hardworking entrepreneurs remain excluded from formal financial systems, I combined literature research with direct field observations. On the ground, I saw that the barrier wasn't a lack of ambition, but an <strong>information gap</strong>—most micro-entrepreneurs lacked structured records of their sales, expenses, and real profits, making them invisible to financial institutions.
+    </p>
+    <p>
+      This discovery sparked my mission to merge <strong>economics, data analytics, and technology</strong>. It led me to design <strong>FORMALINK</strong>, a prototype platform built to help informal businesses turn daily transactions into structured financial histories. Through my upcoming undergraduate studies, I aim to deepen my quantitative and econometric skills to design data-driven solutions for inclusive development.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="tag">03 / Featured Project</div>
+  <h2>🔗 FORMALINK</h2>
+  <p class="subtitle">From Informal Activity to Economic Opportunity — Early-Stage Research & Fintech Prototype</p>
+
+  <div class="card project-card">
+    <span class="project-badge">FEATURED PROTOTYPE · LIVE APPLICATION</span>
+    <h3>Bridging the Financial Information Gap for Micro-Entrepreneurs</h3>
+    
+    <div class="tech-tags">
+      <span class="tech-tag">Python</span>
+      <span class="tech-tag">Streamlit</span>
+      <span class="tech-tag">Pandas</span>
+      <span class="tech-tag">Plotly</span>
+      <span class="tech-tag">Git & GitHub</span>
+      <span class="tech-tag">Econometric Framework</span>
+    </div>
+
+    <ul class="styled-list">
+      <li><strong>The Problem:</strong> In Benin and across West Africa, millions of micro-entrepreneurs operate without structured accounting. Because they do not systematically track daily cash flows, they struggle to know their real profit margins or prove creditworthiness to banks.</li>
+      <li><strong>Research Question:</strong> <em>How can digital record-keeping tools and data analytics help informal micro-entrepreneurs structure their activities, understand their profitability, and prepare progressively for formalization?</em></li>
+  
