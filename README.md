@@ -7,7 +7,7 @@
 
 **Exploring the intersection of Economics, Mathematics, Data and Technology.**
 
-![Profile Banner](assets/profile-banner.png)
+![Profile Banner](assets/file_000000003b6c8210a38d046958722c6a.webp)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/gangnonstephane78-afk)
 [![FORMALINK](https://img.shields.io/badge/FORMALINK-Live%20Prototype-00A884?style=for-the-badge)](https://formlink-48q9pujjzzlymkzdi9xhzu.streamlit.app/)
