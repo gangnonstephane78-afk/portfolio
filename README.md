@@ -35,7 +35,8 @@ I aim to develop strong foundations at the intersection of these disciplines and
 
 **Technology × Data × Economics**
 
-![FORMALINK Main Interface](assets/formalink-home.png)
+![FORMALINK Main Interface](assets/Formalink-home.png)
+
 
 [![Open Platform](https://img.shields.io/badge/OPEN-FORMALINK-00A884?style=for-the-badge)](https://formlink-48q9pujjzzlymkzdi9xhzu.streamlit.app/)
 
