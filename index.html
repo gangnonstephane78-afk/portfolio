@@ -244,3 +244,29 @@
       <a class="btn btn-secondary" href="https://github.com/gangnonstephane78-afk" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
       <a class="btn btn-green" href="https://formlink-48q9pujjzzlymkzdi9xhzu.streamlit.app/" target="_blank" rel="noopener noreferrer">FORMALINK ↗</a>
       <a class="btn btn-secondary"
+</div>
+</div>
+</section>
+</main>
+
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+</script>
+
+</body>
+    </html>
