@@ -254,89 +254,641 @@
     </p>
   </div>
 
-  <!-- 2. FORMALINK Roadmap -->
-  <div class="vision-card">
-    <div class="vision-number">02</div>
-    <h3>FORMALINK: From a Prototype to an International Organization</h3>
-    <p>
-      My long-term ambition is to transform FORMALINK from an early-stage
-      digital platform into an internationally recognized organization
-      dedicated to helping informal businesses progressively structure
-      their activities and access formal economic opportunities.
-    </p>
-    <p>
-      FORMALINK aims to help micro-entrepreneurs record their sales and
-      expenses, understand their business performance, build reliable
-      activity records, and prepare for official registration and
-      formalization procedures.
-    </p>
+  
+<style>
+/* =================================
+   FORMALINK DEVELOPMENT ROADMAP
+================================= */
 
-    <h4 class="roadmap-title">My Development Roadmap</h4>
+.roadmap-section {
+    padding: 90px 6%;
+    background: #0b1425;
+    color: #e8eef9;
+    font-family: 'Inter', Arial, sans-serif;
+}
 
-    <div class="roadmap">
-      <div class="roadmap-item">
-        <span class="roadmap-year">2027–2030</span>
-        <div>
-          <h4>Building a Strong Foundation</h4>
-          <p>
-            Improve and test the platform, learn from entrepreneurs,
-            strengthen its reliability, and develop practical tools
-            adapted to informal businesses.
-          </p>
-        </div>
-      </div>
+.roadmap-container {
+    max-width: 1150px;
+    margin: auto;
+}
 
-      <div class="roadmap-item">
-        <span class="roadmap-year">2030–2035</span>
-        <div>
-          <h4>Expanding Across Benin</h4>
-          <p>
-            Increase its reach among Beninese entrepreneurs, establish
-            institutional partnerships, and make business record-keeping
-            and access to formalization information more accessible.
-          </p>
-        </div>
-      </div>
+.roadmap-header {
+    text-align: center;
+    margin-bottom: 65px;
+}
 
-      <div class="roadmap-item">
-        <span class="roadmap-year">2035–2040</span>
-        <div>
-          <h4>Institutional Recognition and Advocacy</h4>
-          <p>
-            Build a recognized organization, present research findings
-            and concrete proposals to public authorities and economic
-            leaders, and advocate for policies that make formalization
-            more accessible to small businesses.
-          </p>
-        </div>
-      </div>
+.roadmap-header .section-tag {
+    display: inline-block;
+    color: #45d6ad;
+    background: rgba(69, 214, 173, 0.10);
+    border: 1px solid rgba(69, 214, 173, 0.25);
+    padding: 8px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
 
-      <div class="roadmap-item">
-        <span class="roadmap-year">2040–2050</span>
-        <div>
-          <h4>Regional Expansion</h4>
-          <p>
-            Adapt FORMALINK to the needs of other West African countries,
-            taking into account their administrative systems, economic
-            conditions, cultures, and languages.
-          </p>
-        </div>
-      </div>
+.roadmap-header h2 {
+    font-size: clamp(30px, 5vw, 43px);
+    color: #ffffff;
+    margin-bottom: 20px;
+}
 
-      <div class="roadmap-item">
-        <span class="roadmap-year">2050–2060</span>
-        <div>
-          <h4>Long-Term Economic Transformation</h4>
-          <p>
-            Contribute to a future in which businesses across Benin and
-            West Africa can progressively become officially registered,
-            maintain reliable records of their activities, and participate
-            more fully in the formal economy.
-          </p>
-        </div>
-      </div>
+.roadmap-header p {
+    max-width: 850px;
+    margin: auto;
+    color: #aab8cd;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* TIMELINE */
+
+.roadmap-timeline {
+    position: relative;
+    padding-left: 35px;
+}
+
+.roadmap-timeline::before {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        #45d6ad,
+        #4779dc,
+        #45d6ad
+    );
+}
+
+.roadmap-item {
+    position: relative;
+    margin-bottom: 55px;
+    animation: roadmapFade 0.8s ease both;
+}
+
+.roadmap-item::before {
+    content: "";
+    position: absolute;
+    left: -35px;
+    top: 8px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #45d6ad;
+    border: 3px solid #0b1425;
+    box-shadow: 0 0 0 5px rgba(69,214,173,0.13);
+}
+
+.roadmap-card {
+    background: linear-gradient(
+        145deg,
+        #121f34,
+        #101a2c
+    );
+    border: 1px solid rgba(115, 145, 190, 0.17);
+    border-radius: 16px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+.roadmap-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(69,214,173,0.55);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+.roadmap-date {
+    color: #45d6ad;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.roadmap-card h3 {
+    color: #f2f6ff;
+    font-size: 23px;
+    margin: 0 0 25px;
+    line-height: 1.5;
+}
+
+.roadmap-block {
+    margin-top: 27px;
+}
+
+.roadmap-block h4 {
+    color: #83aaff;
+    font-size: 17px;
+    margin-bottom: 13px;
+}
+
+.roadmap-block p {
+    color: #b9c6d9;
+    line-height: 1.85;
+    font-size: 14px;
+}
+
+.roadmap-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.roadmap-list li {
+    position: relative;
+    padding-left: 23px;
+    margin-bottom: 12px;
+    color: #b9c6d9;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.roadmap-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #45d6ad;
+    font-weight: bold;
+}
+
+.roadmap-subtitle {
+    color: #dce7fa !important;
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 12px;
+}
+
+.roadmap-divider {
+    height: 1px;
+    background: rgba(130,155,190,0.15);
+    margin: 25px 0;
+}
+
+/* GUIDING PRINCIPLE */
+
+.roadmap-principle {
+    margin-top: 25px;
+    padding: 35px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        rgba(69,214,173,0.10),
+        rgba(71,121,220,0.12)
+    );
+    border: 1px solid rgba(69,214,173,0.25);
+    border-radius: 16px;
+}
+
+.roadmap-principle h3 {
+    color: #45d6ad;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.roadmap-principle p {
+    color: #d0dbea;
+    line-height: 1.9;
+    max-width: 850px;
+    margin: auto;
+    font-size: 15px;
+}
+
+/* ANIMATION */
+
+@keyframes roadmapFade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .roadmap-section {
+        padding: 65px 5%;
+    }
+
+    .roadmap-header {
+        margin-bottom: 45px;
+    }
+
+    .roadmap-timeline {
+        padding-left: 27px;
+    }
+
+    .roadmap-item::before {
+        left: -27px;
+    }
+
+    .roadmap-timeline::before {
+        left: 7px;
+    }
+
+    .roadmap-card {
+        padding: 21px 17px;
+    }
+
+    .roadmap-card h3 {
+        font-size: 19px;
+    }
+
+    .roadmap-block h4 {
+        font-size: 16px;
+    }
+
+    .roadmap-list li {
+        font-size: 13px;
+    }
+
+    .roadmap-principle {
+        padding: 25px 18px;
+    }
+}
+</style>
+
+<section class="roadmap-section" id="future-goals">
+
+<div class="roadmap-container">
+
+    <div class="roadmap-header">
+
+        <span class="section-tag">
+            Long-Term Vision & Development
+        </span>
+
+        <h2>My Development Roadmap</h2>
+
+        <p>
+            My long-term vision for FORMALINK is based on
+            the combination of academic knowledge,
+            technological development, applied economic
+            research, and professional collaboration.
+            I aim to progressively acquire the expertise
+            required to understand economic challenges,
+            develop reliable digital solutions, conduct
+            empirical research, and contribute to financial
+            inclusion and economic development.
+        </p>
+
     </div>
-  </div>
+
+
+    <div class="roadmap-timeline">
+
+
+        <!-- 2027 - 2030 -->
+
+        <div class="roadmap-item">
+
+            <div class="roadmap-card">
+
+                <div class="roadmap-date">
+                    2027–2030
+                </div>
+
+                <h3>Building a Strong Foundation</h3>
+
+                <div class="roadmap-block">
+
+                    <h4>Academic Development</h4>
+
+                    <p>
+                        Strengthen my foundations through
+                        university coursework in:
+                    </p>
+
+                    <ul class="roadmap-list">
+                        <li><strong>Economics:</strong> Microeconomics, Macroeconomics, Development Economics and Institutional Economics.</li>
+
+                        <li><strong>Applied Mathematics:</strong> Calculus, Linear Algebra and Optimization.</li>
+
+                        <li><strong>Statistics and Econometrics:</strong> Probability, Statistical Inference, Introductory Econometrics and Research Methods.</li>
+
+                        <li><strong>Data Science:</strong> Programming, Python, SQL, Database Management and Data Visualization.</li>
+
+                        <li><strong>Accounting and Finance:</strong> Financial Accounting, Managerial Accounting, Cost Accounting and Financial Mathematics.</li>
+                    </ul>
+
+                </div>
+
+                <div class="roadmap-divider"></div>
+
+                <div class="roadmap-block">
+
+                    <h4>Project Development</h4>
+
+                    <p>
+                        Improve FORMALINK's initial prototype
+                        by developing more reliable business
+                        profiles, financial record-keeping,
+                        inventory management, profitability
+                        monitoring and data visualization tools.
+                    </p>
+
+                    <p>
+                        Continue exploring the needs of informal
+                        entrepreneurs through field research
+                        and user testing.
+                    </p>
+
+                </div>
+
+                <div class="roadmap-divider"></div>
+
+                <div class="roadmap-block">
+
+                    <h4>Progress Indicators</h4>
+
+                    <ul class="roadmap-list">
+                        <li>Relevant university courses completed and applied through academic projects.</li>
+                        <li>Number of platform features developed, tested and documented.</li>
+                        <li>Accuracy and reliability of financial calculations.</li>
+                        <li>Quality and completeness of business records.</li>
+                        <li>Number and diversity of entrepreneurs participating in platform testing.</li>
+                        <li>Improved research methodology and documented field findings.</li>
+                        <li>User feedback and platform usability.</li>
+                        <li>Technical and professional reviews of the platform.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 2030 - 2035 -->
+
+        <div class="roadmap-item">
+
+            <div class="roadmap-card">
+
+                <div class="roadmap-date">
+                    2030–2035
+                </div>
+
+                <h3>Expanding Across Benin</h3>
+
+                <div class="roadmap-block">
+
+                    <h4>Academic Development</h4>
+
+                    <p>
+                        Deepen my knowledge through coursework in:
+                    </p>
+
+                    <ul class="roadmap-list">
+                        <li>Advanced Microeconomics and Development Economics.</li>
+                        <li>Applied Econometrics, Panel Data and Time Series Analysis.</li>
+                        <li>Multivariate Statistics and Quantitative Research.</li>
+                        <li>Corporate Finance, Financial Management and Credit Analysis.</li>
+                        <li>Management Accounting and Cost Management.</li>
+                        <li>Software Engineering, Database Systems and Cybersecurity.</li>
+                        <li>Public Economics, Taxation and Business Law.</li>
+                        <li>Entrepreneurship and Strategic Management.</li>
+                    </ul>
+
+                </div>
+
+                <div class="roadmap-divider"></div>
+
+                <div class="roadmap-block">
+
+                    <h4>Project Development</h4>
+
+                    <p>
+                        Expand FORMALINK's reach among
+                        entrepreneurs in different parts of Benin,
+                        adapt its tools to different economic
+                        activities and improve access to reliable
+                        business management and formalization
+                        information.
+                    </p>
+
+                    <p>
+                        Develop institutional and professional
+                        partnerships to support research,
+                        technological development and user outreach.
+                    </p>
+
+                </div>
+
+                <div class="roadmap-divider"></div>
+
+                <div class="roadmap-block">
+
+                    <h4>Progress Indicators</h4>
+
+                    <ul class="roadmap-list">
+                        <li>Geographical expansion and diversity of participating businesses.</li>
+                        <li>Regular platform usage and user retention.</li>
+                        <li>Improvement in the quality of financial records.</li>
+                        <li>Number of economic sectors represented.</li>
+                        <li>Research reports and statistical studies produced.</li>
+                        <li>Verified administrative information and guidance resources.</li>
+                        <li>Institutional and professional partnerships established.</li>
+                        <li>Platform accessibility, reliability and user satisfaction.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 2035 - 2040 -->
+
+        <div class="roadmap-item">
+
+            <div class="roadmap-card">
+
+                <div class="roadmap-date">
+                    2035–2040
+                </div>
+
+                <h3>Institutional Recognition and Advocacy</h3>
+
+                <div class="roadmap-block">
+
+                    <h4>Academic Development</h4>
+
+                    <p>
+                        Strengthen advanced knowledge in:
+                    </p>
+
+                    <ul class="roadmap-list">
+                        <li>Advanced Econometrics and Causal Inference.</li>
+                        <li>Development Economics and Institutional Economics.</li>
+                        <li>Public Finance and Public Policy.</li>
+                        <li>Program Evaluation and Impact Assessment.</li>
+                        <li>Cost-Benefit Analysis.</li>
+                        <li>Scientific Research and Academic Publishing.</li>
+                        <li>Corporate Governance and Organizational Management.</li>
+                        <li>Regulatory Economics and Data Ethics.</li>
+                    </ul>
+
+                </div>
+
+                <div class="roadmap-divider"></div>
+
+                <div class="roadmap-block">
+
+                    <h4>Project Development</h4>
+
+                    <p>
+                        Develop FORMALINK into a research-oriented
+                        organization that combines technological
+                        innovation, economic analysis and practical
+                        initiatives supporting informal businesses.
+                    </p>
+
+                    <p>
+                        Produce evidence-based studies, research
+                        reports and policy recommendations that
+                        can contribute to discussions with public
+                        institutions, researchers and economic
+                        stakeholders.
+                    </p>
+
+                </div>
+
+                <div class="roadmap-divider"></div>
+
+                <div class="roadmap-block">
+
+                    <h4>Progress Indicators</h4>
+
+                    <ul class="roadmap-list">
+                        <li>Number of advanced research studies and scientific reports completed.</li>
+                        <li>Research quality and independent methodological reviews.</li>
+                        <li>Number of research collaborations and institutional partnerships.</li>
+                        <li>Evidence-based recommendations presented to relevant stakeholders.</li>
+                        <li>Scientific and institutional presentations.</li>
+                        <li>Documented improvements in business management practices.</li>
+                        <li>Transparent organizational governance and data protection procedures.</li>
+                        <li>Long-term organizational and financial sustainability.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 2040 - 2050 -->
+
+        <div class="roadmap-item">
+
+            <div class="roadmap-card">
+
+                <div class="roadmap-date">
+                    2040–2050
+                </div>
+
+                <h3>Regional Expansion</h3>
+
+                <div class="roadmap-block">
+
+                    <h4>Academic Development</h4>
+
+                    <p>
+                        Deepen expertise through coursework in:
+                    </p>
+
+                    <ul class="roadmap-list">
+                        <li>International Economics and Regional Integration.</li>
+                        <li>Comparative Development Economics.</li>
+                        <li>Comparative Institutional and Regulatory Analysis.</li>
+                        <li>International Finance.</li>
+                        <li>Advanced Econometric Methods.</li>
+                        <li>Data Engineering and Information Systems.</li>
+                        <li>International Business Law.</li>
+                        <li>Cross-Cultural Management and Regional Economic Development.</li>
+                    </ul>
+
+                </div>
+
+                <div class="roadmap-divider"></div>
+
+                <div class="roadmap-block">
+
+                    <h4>Project Development</h4>
+
+                    <p>
+                        Explore the adaptation of FORMALINK
+                        to other West African countries by studying
+                        their economic environments, administrative
+                        systems, regulatory frameworks, languages
+                        and entrepreneurial needs.
+                    </p>
+
+                    <p>
+                        Develop local collaborations and conduct
+                        pilot projects before considering broader
+                        implementation in each new market.
+                    </p>
+
+                </div>
+
+                <div class="roadmap-divider"></div>
+
+                <div class="roadmap-block">
+
+                    <h4>Progress Indicators</h4>
+
+                    <ul class="roadmap-list">
+                        <li>Number of countries studied and regional economic assessments completed.</li>
+                        <li>Country-specific regulatory frameworks reviewed with qualified local professionals.</li>
+                        <li>Adapted platform versions and language support.</li>
+                        <li>Regional academic, institutional and business partnerships.</li>
+                        <li>Pilot projects and field research conducted in new markets.</li>
+                        <li>User adoption, retention and satisfaction across countries.</li>
+                        <li>Comparative economic research and documented outcomes.</li>
+                        <li>Sustainable regional development and organizational capacity.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- GUIDING PRINCIPLE -->
+
+    <div class="roadmap-principle">
+
+        <h3>Guiding Principle</h3>
+
+        <p>
+            My objective is to combine academic learning,
+            scientific research, technological innovation
+            and collaboration with experienced professionals
+            to build solutions grounded in real economic needs.
+        </p>
+
+    </div>
+
+</div>
+
+  </section>
+          
 
   <!-- 3. Research and Innovation -->
   <div class="vision-card">
